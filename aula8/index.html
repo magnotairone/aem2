@@ -2843,29 +2843,30 @@ Fonte: [Artificial Analysis](https://artificialanalysis.ai/), *Intelligence Inde
 
 - Outros critérios: velocidade, janela de contexto, privacidade dos dados, suporte ao português, modelo aberto *vs.* fechado.
 
----
-# Exercício: quanto custa?
+&lt;!-- --- --&gt;
+&lt;!-- # Exercício: quanto custa? --&gt;
 
-Você precisa classificar **10 mil** avaliações de clientes. Cada chamada usa cerca de **500 tokens de entrada** e **50 de saída**. Compare dois modelos (preços em US$ por milhão de tokens):
+&lt;!-- Você precisa classificar **10 mil** avaliações de clientes. Cada chamada usa cerca de **500 tokens de entrada** e **50 de saída**. Compare dois modelos (preços em US$ por milhão de tokens): --&gt;
 
-| Modelo | Entrada | Saída |
-|---|---|---|
-| A (pequeno) | 0,10 | 0,40 |
-| B (fronteira) | 5,00 | 25,00 |
+&lt;!-- | Modelo | Entrada | Saída | --&gt;
+&lt;!-- |---|---|---| --&gt;
+&lt;!-- | A (pequeno) | 0,10 | 0,40 | --&gt;
+&lt;!-- | B (fronteira) | 5,00 | 25,00 | --&gt;
 
-Lembre: `\(\text{custo} = \dfrac{\text{tokens}_{\text{entrada}}}{10^6} \times p_{\text{entrada}} + \dfrac{\text{tokens}_{\text{saída}}}{10^6} \times p_{\text{saída}}\)`
+&lt;!-- Lembre: `\(\text{custo} = \dfrac{\text{tokens}_{\text{entrada}}}{10^6} \times p_{\text{entrada}} + \dfrac{\text{tokens}_{\text{saída}}}{10^6} \times p_{\text{saída}}\)` --&gt;
 
---
+&lt;!-- -- --&gt;
 
-**Solução**: no total, são `\(10.000 \times 500 = 5\)` milhões de tokens de entrada e `\(10.000 \times 50 = 0{,}5\)` milhão de saída.
+&lt;!-- **Solução**: no total, são `\(10.000 \times 500 = 5\)` milhões de tokens de entrada e `\(10.000 \times 50 = 0{,}5\)` milhão de saída. --&gt;
 
-- Modelo A: `\(5 \times 0{,}10 + 0{,}5 \times 0{,}40 =\)` **US$ 0,70**
+&lt;!-- - Modelo A: `\(5 \times 0{,}10 + 0{,}5 \times 0{,}40 =\)` **US$ 0,70** --&gt;
 
-- Modelo B: `\(5 \times 5{,}00 + 0{,}5 \times 25{,}00 =\)` **US$ 37,50** (mais de 50 vezes o custo de A)
+&lt;!-- - Modelo B: `\(5 \times 5{,}00 + 0{,}5 \times 25{,}00 =\)` **US$ 37,50** (mais de 50 vezes o custo de A) --&gt;
 
-.footnote[
-Preços hipotéticos, apenas para o exercício.
-]
+&lt;!-- .footnote[ --&gt;
+&lt;!-- Preços hipotéticos, apenas para o exercício. --&gt;
+&lt;!-- ] --&gt;
+
 
 ---
 # Discussão
